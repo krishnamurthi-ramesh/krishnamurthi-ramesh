@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-profile.svg" alt="R. Krishnamurthi — Associate PM, Product Analyst & Business Analyst" width="100%" />
+<img src="assets/hero-banner-v2.svg" alt="R. Krishnamurthi — Associate PM, Product Analyst & Business Analyst" width="100%" />
 
 <br/>
 
@@ -10,9 +10,9 @@
       <img src="assets/krishnamurthi.jpg" alt="R. Krishnamurthi" width="175" />
     </td>
     <td valign="middle">
-      <h3>👋 Hi, I'm <b>R. Krishnamurthi</b></h3>
+      <h3>💡 Bridging Product Strategy, Data Analytics &amp; AI Execution</h3>
       <p>
-        IIM Visakhapatnam MBA (PGPMCI) candidate and IIITDM Kurnool B.Tech CSE graduate <b>actively seeking Full-Time roles (priority)</b> in <b>Associate Product Management (APM)</b>, <b>Product Analytics</b>, and <b>Business Analysis</b>. I bridge customer discovery, SQL/Python analytics, and unit economics with hands-on AI &amp; B2B SaaS execution.
+        I turn ambiguous customer pain into structured PRDs, SQL &amp; funnel insights, unit-economics models, and shipped B2B SaaS / AI workflows.
       </p>
       <p>
         <a href="https://krishnamurthi-apm-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Product_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
