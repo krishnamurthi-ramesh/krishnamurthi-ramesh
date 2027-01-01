@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 350" width="1160" height="350" role="img" aria-label="Product Showcase Cards">
+  <defs>
+    <linearGradient id="sbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#151e32"/>
+    </linearGradient>
+    <linearGradient id="sg1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <!-- Card 1: APFlow -->
+    <g transform="translate(0, 0)">
+      <rect width="568" height="164" rx="14" fill="url(#sbg)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="20" y="18" width="128" height="22" rx="11" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6"/>
+      <circle cx="32" cy="29" r="3.5" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="43" y="33" fill="#bae6fd" font-size="10.5" font-weight="700">FLAGSHIP • LIVE</text>
+      <text x="20" y="66" fill="#ffffff" font-size="22" font-weight="800">APFlow — Human-Gated AI AP Workflow</text>
+      <text x="20" y="88" fill="#cbd5e1" font-size="13">n8n + Gemini extraction + 19+ deterministic financial/fraud rules + Odoo draft bills</text>
+      <line x1="20" y1="108" x2="548" y2="108" stroke="#1e293b" stroke-width="2"/>
+      <line x1="20" y1="108" x2="548" y2="108" stroke="url(#sg1)" stroke-width="2" stroke-dasharray="8 12">
+        <animate attributeName="stroke-dashoffset" from="40" to="0" dur="1.8s" repeatCount="indefinite"/>
+      </line>
+      <text x="20" y="138" fill="#34d399" font-size="12.5" font-weight="700">100% Human-Gated</text>
+      <text x="175" y="138" fill="#38bdf8" font-size="12.5" font-weight="700">$0.00054 / doc</text>
+      <text x="315" y="138" fill="#a78bfa" font-size="12.5" font-weight="700">430-Doc Benchmark</text>
+    </g>
+
+    <!-- Card 2: Shopify FlowLens -->
+    <g transform="translate(592, 0)">
+      <rect width="568" height="164" rx="14" fill="url(#sbg)" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="20" y="18" width="142" height="22" rx="11" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.6"/>
+      <text x="33" y="33" fill="#c7d2fe" font-size="10.5" font-weight="700">B2B SaaS • PRD + PROTOTYPE</text>
+      <text x="20" y="66" fill="#ffffff" font-size="22" font-weight="800">Shopify FlowLens — Workflow Reliability</text>
+      <text x="20" y="88" fill="#cbd5e1" font-size="13">Eliminates silent merchant automation failures via preflight validation &amp; diagnostics</text>
+      <line x1="20" y1="108" x2="548" y2="108" stroke="#1e293b" stroke-width="2"/>
+      <circle r="3.5" fill="#a78bfa">
+        <animateMotion dur="2.8s" repeatCount="indefinite" path="M 20 108 L 548 108"/>
+      </circle>
+      <text x="20" y="138" fill="#a78bfa" font-size="12.5" font-weight="700">North Star:</text>
+      <text x="98" y="138" fill="#e2e8f0" font-size="12.5">Share of activated workflows achieving intended outcomes</text>
+    </g>
+
+    <!-- Card 3: Comet AI Search -->
+    <g transform="translate(0, 184)">
+      <rect width="568" height="164" rx="14" fill="url(#sbg)" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="20" y="18" width="150" height="22" rx="11" fill="#0f172a" stroke="#34d399" stroke-opacity="0.6"/>
+      <text x="33" y="33" fill="#a7f3d0" font-size="10.5" font-weight="700">AI COMMERCE • GROWTH</text>
+      <text x="20" y="66" fill="#ffffff" font-size="22" font-weight="800">Comet AI Search — Persistent Fit Memory</text>
+      <text x="20" y="88" fill="#cbd5e1" font-size="13">Tackles 42% pre-product-page drop-off from session resets with fit memory</text>
+      <line x1="20" y1="108" x2="548" y2="108" stroke="#1e293b" stroke-width="2"/>
+      <circle r="3.5" fill="#34d399">
+        <animateMotion dur="3.1s" repeatCount="indefinite" path="M 20 108 L 548 108"/>
+      </circle>
+      <text x="20" y="138" fill="#34d399" font-size="12.5" font-weight="700">North Star:</text>
+      <text x="98" y="138" fill="#e2e8f0" font-size="12.5">Search-to-Add-to-Cart  •  Projected +22% uplift (unvalidated)</text>
+    </g>
+
+    <!-- Card 4: AI Inference Unit Economics -->
+    <g transform="translate(592, 184)">
+      <rect width="568" height="164" rx="14" fill="url(#sbg)" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="20" y="18" width="158" height="22" rx="11" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.6"/>
+      <text x="33" y="33" fill="#fde68a" font-size="10.5" font-weight="700">AI ECONOMICS • SIMULATOR</text>
+      <text x="20" y="66" fill="#ffffff" font-size="22" font-weight="800">Semantic Router &amp; Unit Economics</text>
+      <text x="20" y="88" fill="#cbd5e1" font-size="13">Model-routing simulator optimizing cost vs. latency at assumed 100K DAU</text>
+      <line x1="20" y1="108" x2="548" y2="108" stroke="#1e293b" stroke-width="2"/>
+      <circle r="3.5" fill="#fbbf24">
+        <animateMotion dur="2.5s" repeatCount="indefinite" path="M 20 108 L 548 108"/>
+      </circle>
+      <text x="20" y="138" fill="#fbbf24" font-size="12.5" font-weight="700">-66.8% Spend</text>
+      <text x="128" y="138" fill="#38bdf8" font-size="12.5" font-weight="700">-57.1% Latency</text>
+      <text x="245" y="138" fill="#94a3b8" font-size="12">(simulation, not production)</text>
+    </g>
+  </g>
+</svg>

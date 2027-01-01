@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 190" width="1160" height="190" role="img" aria-label="Career and Education Timeline">
+  <defs>
+    <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1160" height="190" rx="14" fill="url(#tbg)" stroke="#1e293b"/>
+  <text x="32" y="34" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">EXPERIENCE &amp; EDUCATION JOURNEY</text>
+
+  <!-- Timeline Rail -->
+  <line x1="90" y1="88" x2="1070" y2="88" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <circle r="5.5" fill="#34d399">
+    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 90 88 L 1070 88"/>
+  </circle>
+
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <!-- Node 1 -->
+    <circle cx="130" cy="88" r="8" fill="#38bdf8"/>
+    <text x="130" y="68" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="700">JUN – AUG 2024</text>
+    <text x="130" y="118" text-anchor="middle" fill="#f8fafc" font-size="13.5" font-weight="700">Treacle Technologies</text>
+    <text x="130" y="136" text-anchor="middle" fill="#94a3b8" font-size="11.5">Dev Eng Intern (SIIC, IIT Kanpur)</text>
+    <text x="130" y="153" text-anchor="middle" fill="#34d399" font-size="11">-40% detect time · -80% alerts</text>
+
+    <!-- Node 2 -->
+    <circle cx="430" cy="88" r="8" fill="#818cf8"/>
+    <text x="430" y="68" text-anchor="middle" fill="#a78bfa" font-size="11.5" font-weight="700">APR – JUL 2025</text>
+    <text x="430" y="118" text-anchor="middle" fill="#f8fafc" font-size="13.5" font-weight="700">Meraqui (Karam.ai)</text>
+    <text x="430" y="136" text-anchor="middle" fill="#94a3b8" font-size="11.5">Data Science Intern (AI Payroll)</text>
+    <text x="430" y="153" text-anchor="middle" fill="#34d399" font-size="11">-15% entry · -13% errors</text>
+
+    <!-- Node 3 -->
+    <circle cx="730" cy="88" r="8" fill="#fbbf24"/>
+    <text x="730" y="68" text-anchor="middle" fill="#fbbf24" font-size="11.5" font-weight="700">JAN – JUL 2026</text>
+    <text x="730" y="118" text-anchor="middle" fill="#f8fafc" font-size="13.5" font-weight="700">IIITDM Kurnool</text>
+    <text x="730" y="136" text-anchor="middle" fill="#94a3b8" font-size="11.5">Research Intern (Verifiable AI)</text>
+    <text x="730" y="153" text-anchor="middle" fill="#fde68a" font-size="11">B.Tech CSE (2022–2026)</text>
+
+    <!-- Node 4 -->
+    <circle cx="1010" cy="88" r="9" fill="#34d399">
+      <animate attributeName="r" values="8;11;8" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1010" y="68" text-anchor="middle" fill="#34d399" font-size="11.5" font-weight="700">2025 – 2027</text>
+    <text x="1010" y="118" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="800">IIM Visakhapatnam</text>
+    <text x="1010" y="136" text-anchor="middle" fill="#cbd5e1" font-size="11.5">M.B.A. (PGPMCI) • CPAC Rep</text>
+    <text x="1010" y="153" text-anchor="middle" fill="#34d399" font-size="11">Seeking Associate PM Roles</text>
+  </g>
+</svg>
