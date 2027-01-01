@@ -34,13 +34,13 @@
 
   <!-- Live Status Pill -->
   <g transform="translate(56, 36)">
-    <rect width="344" height="30" rx="15" fill="#0f172a" stroke="#34d399" stroke-opacity="0.65"/>
+    <rect width="510" height="30" rx="15" fill="#0f172a" stroke="#34d399" stroke-opacity="0.65"/>
     <circle cx="18" cy="15" r="4.5" fill="#34d399">
       <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
       <animate attributeName="r" values="4;5.5;4" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="32" y="19.5" fill="#a7f3d0" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">
-      ACTIVELY SEEKING ASSOCIATE PM ROLES
+    <text x="32" y="19.5" fill="#a7f3d0" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="0.3">
+      SEEKING FULL-TIME: APM  •  PRODUCT ANALYST  •  BUSINESS ANALYST
     </text>
   </g>
 
@@ -48,8 +48,8 @@
   <text x="56" y="114" fill="#ffffff" font-family="Segoe UI, system-ui, sans-serif" font-size="46" font-weight="800" letter-spacing="-1">
     R. <tspan fill="url(#pacc)">Krishnamurthi</tspan>
   </text>
-  <text x="58" y="148" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="18.5" font-weight="400">
-    Aspiring Product Manager  •  IIM Visakhapatnam (MBA)  •  IIITDM Kurnool (B.Tech CSE)
+  <text x="58" y="148" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="400">
+    Associate PM  •  Product Analyst  •  Business Analyst  |  IIM Visakhapatnam MBA &amp; B.Tech CSE
   </text>
 
   <!-- Animated Signal Line -->
@@ -64,19 +64,19 @@
   <!-- 4 Focus Pillars -->
   <g transform="translate(56, 204)" font-family="Segoe UI, system-ui, sans-serif">
     <rect x="0" y="0" width="256" height="48" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155"/>
-    <text x="16" y="21" fill="#38bdf8" font-size="11.5" font-weight="700">AI PRODUCTS</text>
-    <text x="16" y="38" fill="#e2e8f0" font-size="12.5">Verifiable &amp; Human-Gated Workflows</text>
+    <text x="16" y="21" fill="#38bdf8" font-size="11.5" font-weight="700">ASSOCIATE PM</text>
+    <text x="16" y="38" fill="#e2e8f0" font-size="12.5">Discovery, PRDs &amp; 0-to-1 Execution</text>
 
     <rect x="276" y="0" width="256" height="48" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155"/>
-    <text x="292" y="21" fill="#a78bfa" font-size="11.5" font-weight="700">B2B SaaS &amp; ERP</text>
-    <text x="292" y="38" fill="#e2e8f0" font-size="12.5">Workflow Reliability &amp; APIs</text>
+    <text x="292" y="21" fill="#a78bfa" font-size="11.5" font-weight="700">PRODUCT ANALYST</text>
+    <text x="292" y="38" fill="#e2e8f0" font-size="12.5">Funnels, North Star &amp; Experimentation</text>
 
     <rect x="552" y="0" width="256" height="48" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155"/>
-    <text x="568" y="21" fill="#34d399" font-size="11.5" font-weight="700">GROWTH &amp; METRICS</text>
-    <text x="568" y="38" fill="#e2e8f0" font-size="12.5">North Star, Funnels &amp; Unit Economics</text>
+    <text x="568" y="21" fill="#34d399" font-size="11.5" font-weight="700">BUSINESS ANALYST</text>
+    <text x="568" y="38" fill="#e2e8f0" font-size="12.5">SQL, Unit Economics &amp; ERP/ETL</text>
 
     <rect x="828" y="0" width="260" height="48" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155"/>
-    <text x="844" y="21" fill="#fbbf24" font-size="11.5" font-weight="700">0-TO-1 EXECUTION</text>
-    <text x="844" y="38" fill="#e2e8f0" font-size="12.5">PRDs, Prototypes &amp; Live Code</text>
+    <text x="844" y="21" fill="#fbbf24" font-size="11.5" font-weight="700">AI &amp; B2B SaaS</text>
+    <text x="844" y="38" fill="#e2e8f0" font-size="12.5">Verifiable AI &amp; Workflow Automation</text>
   </g>
 </svg>

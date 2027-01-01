@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0f172a&height=105&section=header&text=R.%20KRISHNAMURTHI&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Associate%20Product%20Manager%20Candidate%20%E2%80%A2%20AI%20Products%2C%20B2B%20SaaS%20%26%20Growth&descAlignY=68&descSize=14" width="100%" alt="Header Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:0f172a&height=105&section=header&text=R.%20KRISHNAMURTHI&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full-Time%20Roles%3A%20Associate%20PM%20%E2%80%A2%20Product%20Analyst%20%E2%80%A2%20Business%20Analyst&descAlignY=68&descSize=14" width="100%" alt="Header Wave" />
 
 <img src="assets/hero-profile.svg" alt="R. Krishnamurthi — Aspiring Product Manager | AI Products, B2B SaaS & Growth" width="100%" />
 
@@ -14,10 +14,10 @@
     <td valign="middle">
       <h3>👋 Hi, I'm <b>R. Krishnamurthi</b></h3>
       <p>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=18&duration=2600&pause=850&color=38BDF8&vCenter=true&width=600&lines=Aspiring+Product+Manager+%7C+Seeking+APM+Roles;IIM+Visakhapatnam+MBA+(PGPMCI)+%26+IIITDM+Kurnool+CSE;AI+Products+%E2%80%A2+B2B+SaaS+Workflows+%E2%80%A2+Growth+Strategy;Customer+Pain+%E2%86%92+PRD+%E2%86%92+Prototype+%E2%86%92+Measurable+Impact" alt="Typing Animation"/>
+        <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=700&size=18&duration=2600&pause=850&color=38BDF8&vCenter=true&width=620&lines=Seeking+Full-Time+Roles%3A+APM+%7C+Product+Analyst+%7C+Business+Analyst;IIM+Visakhapatnam+MBA+(PGPMCI)+%26+IIITDM+Kurnool+B.Tech+CSE;Funnels%2C+SQL%2C+Unit+Economics%2C+PRDs+%26+AI+Workflow+Automation;Customer+Pain+%E2%86%92+Data+Insights+%E2%86%92+Product+Execution+%E2%86%92+Impact" alt="Typing Animation"/>
       </p>
       <p>
-        IIM Visakhapatnam MBA candidate and Computer Science engineer with hands-on experience in <b>AI products, B2B SaaS workflows, and growth</b>. I turn ambiguous customer pain into crisp PRDs, working prototypes, and measurable business outcomes.
+        IIM Visakhapatnam MBA candidate and Computer Science engineer <b>actively seeking Full-Time roles (priority)</b> in <b>Associate Product Management (APM)</b>, <b>Product Analytics</b>, and <b>Business Analysis</b>. I combine structured product discovery, SQL/Python analytics, and unit economics with hands-on AI &amp; B2B SaaS execution.
       </p>
       <p>
         <a href="https://krishnamurthi-apm-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Product_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -30,6 +30,16 @@
 </table>
 
 </div>
+
+---
+
+## 🎯 Target Full-Time Roles & Readiness
+
+| Target Role | Core Skills & Frameworks | Proven Evidence |
+|---|---|---|
+| **Associate Product Manager (APM)** *(Priority)* | Product discovery, user research, PRDs, opportunity prioritization, Figma prototyping, stakeholder management, 0-to-1 AI & B2B SaaS delivery | Shipped **APFlow**, **Shopify FlowLens** PRD + prototype, **Comet AI Search** strategy, & **StudyTube** |
+| **Product Analyst** | Funnel & drop-off analysis, North Star & guardrail KPIs, controlled experiment design, SQL, Python, telemetry & dashboarding | Defined North Star + guardrails across 4 product cases; cut detection time **-40%** on **100K+ logs/day** |
+| **Business Analyst** | Unit economics, financial modelling, ROI/break-even analysis, ERP & ETL process mapping, requirements & onboarding docs | Cut ERP manual entry **-15%** & inconsistencies **-13%** at **Karam.ai**; modelled **-66.8%** AI spend at 100K DAU |
 
 ---
 
@@ -150,7 +160,7 @@
 ---
 
 <div align="center">
-  <h3>🤝 Open to Associate Product Manager (APM) Roles &amp; Product Opportunities</h3>
+  <h3>🤝 Actively Seeking Full-Time Roles: Associate Product Manager (Priority) • Product Analyst • Business Analyst</h3>
   <p>
     <a href="https://krishnamurthi-apm-portfolio.vercel.app/" target="_blank"><b>Product Portfolio</b></a> &nbsp;•&nbsp;
     <a href="https://www.linkedin.com/in/krishna9003762619murthi/" target="_blank"><b>LinkedIn</b></a> &nbsp;•&nbsp;
