@@ -17,7 +17,7 @@
 
 | Target Role | Core Skills & Frameworks | Proven Evidence |
 |---|---|---|
-| **Associate Product Manager (APM)** *(Priority)* | Product discovery, user research, PRDs, opportunity prioritization, Figma prototyping, stakeholder management, 0-to-1 AI & B2B SaaS delivery | Shipped **APFlow**, **Shopify FlowLens** PRD + prototype, **Comet AI Search** strategy, & **StudyTube** |
+| **Associate Product Manager (APM)** | Product discovery, user research, PRDs, opportunity prioritization, Figma prototyping, stakeholder alignment, 0-to-1 AI & B2B SaaS delivery | Shipped **APFlow**, **Shopify FlowLens** PRD + prototype, **Comet AI Search** strategy, & **StudyTube** |
 | **Product Analyst** | Funnel & drop-off analysis, North Star & guardrail KPIs, controlled experiment design, SQL, Python, telemetry & dashboarding | Defined North Star + guardrails across 4 product cases; cut detection time **-40%** on **100K+ logs/day** |
 | **Business Analyst** | Unit economics, financial modelling, ROI/break-even analysis, ERP & ETL process mapping, requirements & onboarding docs | Cut ERP manual entry **-15%** & inconsistencies **-13%** at **Karam.ai**; modelled **-66.8%** AI spend at 100K DAU |
 
@@ -79,25 +79,22 @@
 
 ---
 
-## 📊 GitHub Insights
+## 📐 Product & Analytical Rigor
 
-<div align="center">
-  <a href="https://github.com/krishnamurthi-ramesh/AP-Flow">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krishnamurthi-ramesh&repo=AP-Flow&theme=tokyonight&hide_border=true" alt="AP-Flow Pinned Repo" />
-  </a>
-</div>
+> Every initiative is anchored on **explicit problem framing, a North Star metric, counter-balancing guardrails, and honest separation of measured vs. modelled outcomes.**
 
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krishnamurthi-ramesh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnamurthi-ramesh&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak" />
-</div>
+| Initiative | North Star Metric | Guardrails | Evidence & Rigor Standard |
+|---|---|---|---|
+| **[APFlow](https://github.com/krishnamurthi-ramesh/AP-Flow)** | Straight-through & exception-resolved invoices with **100% human sign-off** | False-positive hold rate, SLA escalation latency, SoD enforcement | **Measured:** `$0.00054`/doc AI cost; **430-doc** rule benchmark; **150** scanned SROIE receipts (`72.7%`, 95% CI `65.3–79.3%`) |
+| **Shopify FlowLens** | Share of activated workflows achieving intended outcomes | Preventable failure rate & merchant troubleshooting time | **Structured:** Competitive teardown, PRD, & preflight validation prototype |
+| **Comet AI Search** | Search-to-add-to-cart conversion rate | Session latency & fit-memory relevance | **Hypothesis:** `42%` pre-product-page drop-off; projected `+22%` uplift *(explicitly tagged unvalidated, pending A/B test)* |
+| **StudyTube** | Learning minutes delivered per GB of data | CPU overhead (`<0.2%`) & playback quality | **Measured:** `4.55 GB` saved (`63.2%` avg, `91%` peak) across 4-mode Chrome extension testing |
+| **Semantic Router** | Quality-qualified responses per dollar | Output accuracy & p95 latency | **Simulated (100K DAU):** `-66.8%` inference spend & `-57.1%` latency *(explicitly tagged simulation, not production)* |
 
 ---
 
 <div align="center">
-  <h3>🤝 Open to Full-Time Roles: Associate Product Manager (Priority) • Product Analyst • Business Analyst</h3>
+  <h3>🤝 Priority: Full-Time Roles — Actively Seeking Associate Product Manager, Product Analyst &amp; Business Analyst Opportunities</h3>
   <p>
     <a href="https://krishnamurthi-apm-portfolio.vercel.app/" target="_blank"><b>Product Portfolio</b></a> &nbsp;•&nbsp;
     <a href="https://www.linkedin.com/in/krishna9003762619murthi/" target="_blank"><b>LinkedIn</b></a> &nbsp;•&nbsp;

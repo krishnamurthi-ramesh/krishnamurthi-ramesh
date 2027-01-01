@@ -41,13 +41,13 @@
 
   <!-- Live Status Pill -->
   <g transform="translate(56, 34)">
-    <rect width="510" height="30" rx="15" fill="#0f172a" stroke="#34d399" stroke-opacity="0.65"/>
+    <rect width="548" height="30" rx="15" fill="#0f172a" stroke="#34d399" stroke-opacity="0.65"/>
     <circle cx="18" cy="15" r="4.5" fill="#34d399">
       <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
       <animate attributeName="r" values="4;5.5;4" dur="1.6s" repeatCount="indefinite"/>
     </circle>
     <text x="32" y="19.5" fill="#a7f3d0" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="0.3">
-      SEEKING FULL-TIME: APM  •  PRODUCT ANALYST  •  BUSINESS ANALYST
+      PRIORITY: FULL-TIME  •  APM  •  PRODUCT ANALYST  •  BUSINESS ANALYST
     </text>
   </g>
 
