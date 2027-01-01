@@ -1,28 +1,13 @@
 <div align="center">
 
-<img src="assets/hero-banner-v2.svg" alt="R. Krishnamurthi — Associate PM, Product Analyst & Business Analyst" width="100%" />
+<img src="assets/hero-unified.svg" alt="R. Krishnamurthi — Associate PM, Product Analyst & Business Analyst" width="100%" />
 
-<br/>
-
-<table>
-  <tr>
-    <td width="205" align="center" valign="middle">
-      <img src="assets/krishnamurthi.jpg" alt="R. Krishnamurthi" width="175" />
-    </td>
-    <td valign="middle">
-      <h3>💡 Bridging Product Strategy, Data Analytics &amp; AI Execution</h3>
-      <p>
-        I turn ambiguous customer pain into structured PRDs, SQL &amp; funnel insights, unit-economics models, and shipped B2B SaaS / AI workflows.
-      </p>
-      <p>
-        <a href="https://krishnamurthi-apm-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Product_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-        <a href="https://www.linkedin.com/in/krishna9003762619murthi/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-        <a href="mailto:krishnamurthi.ramesh25-07@iimv.ac.in"><img src="https://img.shields.io/badge/Email_Me-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-        <a href="https://github.com/krishnamurthi-ramesh/AP-Flow" target="_blank"><img src="https://img.shields.io/badge/Flagship_Repo-APFlow-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="APFlow"/></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://krishnamurthi-apm-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Product_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/krishna9003762619murthi/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:krishnamurthi.ramesh25-07@iimv.ac.in"><img src="https://img.shields.io/badge/Email_Me-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/krishnamurthi-ramesh/AP-Flow" target="_blank"><img src="https://img.shields.io/badge/Flagship_Repo-APFlow-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="APFlow"/></a>
+</p>
 
 </div>
 
